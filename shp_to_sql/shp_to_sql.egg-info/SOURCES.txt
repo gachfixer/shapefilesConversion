@@ -1,0 +1,8 @@
+pyproject.toml
+shp_to_sql.py
+shp_to_sql.egg-info/PKG-INFO
+shp_to_sql.egg-info/SOURCES.txt
+shp_to_sql.egg-info/dependency_links.txt
+shp_to_sql.egg-info/entry_points.txt
+shp_to_sql.egg-info/requires.txt
+shp_to_sql.egg-info/top_level.txt

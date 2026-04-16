@@ -1,0 +1,2 @@
+[console_scripts]
+shapefile-to-html = shapefile_to_html:main

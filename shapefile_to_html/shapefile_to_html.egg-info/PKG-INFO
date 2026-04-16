@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: shapefile-to-html
+Version: 1.0.0
+Summary: Convert shapefiles to a self-contained interactive HTML map
+Requires-Python: >=3.10
+Requires-Dist: geopandas

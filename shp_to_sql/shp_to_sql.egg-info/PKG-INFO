@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: shp_to_sql
+Version: 1.0.0
+Summary: Convert shapefiles to PostGIS INSERT SQL, reprojected to WGS84
+Requires-Python: >=3.10
+Requires-Dist: pyshp>=2.3.1
+Requires-Dist: pyproj>=3.6.0

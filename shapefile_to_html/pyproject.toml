@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=42"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shapefile-to-html"
+version = "1.0.0"
+description = "Convert shapefiles to a self-contained interactive HTML map"
+requires-python = ">=3.10"
+dependencies = ["geopandas"]
+
+[project.scripts]
+shapefile-to-html = "shapefile_to_html:main"
+
+[tool.setuptools]
+py-modules = ["shapefile_to_html"]

@@ -1,0 +1,2 @@
+[console_scripts]
+shp_to_sql = shp_to_sql:main

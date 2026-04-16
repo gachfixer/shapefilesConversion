@@ -1,0 +1,8 @@
+pyproject.toml
+shapefile_to_html.py
+shapefile_to_html.egg-info/PKG-INFO
+shapefile_to_html.egg-info/SOURCES.txt
+shapefile_to_html.egg-info/dependency_links.txt
+shapefile_to_html.egg-info/entry_points.txt
+shapefile_to_html.egg-info/requires.txt
+shapefile_to_html.egg-info/top_level.txt
